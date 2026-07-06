@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/amankumarcodes"><img src="https://github-profile-trophy.vercel.app/?username=amankumarcodes&theme=nord&column=7&margin-w=15&margin-h=15" alt="Trophy Stats"/></a>
+  <a href="https://github.com/kumaramanofficial"><img src="https://github-profile-trophy.vercel.app/?username=kumaramanofficial&theme=nord&column=7&margin-w=15&margin-h=15" alt="Trophy Stats"/></a>
 </p>
 
 ## 👨‍💻 About Me
@@ -42,15 +42,15 @@ I'm a passionate BCA student with a strong focus on frontend development and cyb
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=amankumarcodes&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide=python,java" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=amankumarcodes&show_icons=true&locale=en&layout=compact&theme=default&hide=python,java" />
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=amankumarcodes&show_icons=true&locale=en&layout=compact&theme=default&hide=python,java" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kumaramanofficial&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide=python,java" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=kumaramanofficial&show_icons=true&locale=en&layout=compact&theme=default&hide=python,java" />
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=kumaramanofficial&show_icons=true&locale=en&layout=compact&theme=default&hide=python,java" />
   </picture>
   
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=amankumarcodes&show_icons=true&locale=en&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=amankumarcodes&show_icons=true&locale=en&theme=default" />
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=amankumarcodes&show_icons=true&locale=en&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kumaramanofficial&show_icons=true&locale=en&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kumaramanofficial&show_icons=true&locale=en&theme=default" />
+    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=kumaramanofficial&show_icons=true&locale=en&theme=default" />
   </picture>
 </div>
 
@@ -61,16 +61,16 @@ I'm a passionate BCA student with a strong focus on frontend development and cyb
 ## 🤝 Connect with me
 
 <p align="center">
-  <a href="https://linkedin.com/in/devamankumar" target="_blank" style="margin: 0 10px;">
+  <a href="https://linkedin.com/in/kumaramanofficial" target="_blank" style="margin: 0 10px;">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
   </a>
-  <a href="https://github.com/amankumarcodes" target="_blank" style="margin: 0 10px;">
+  <a href="https://github.com/kumaramanofficial" target="_blank" style="margin: 0 10px;">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
   </a>
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=amankumarcodes&label=Profile%20views&color=0e75b6&style=flat" alt="visitors" />
+  <img src="https://komarev.com/ghpvc/?username=kumaramanofficial&label=Profile%20views&color=0e75b6&style=flat" alt="visitors" />
 </div>
 
 <p align="center">Show ❤️ by starring repositories you find helpful!</p>
