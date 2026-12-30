@@ -1,81 +1,75 @@
 # 👋 Hey, I'm Aman Kumar
 
-### `Full-Stack Developer` · `AI Enthusiast` · `Problem Solver`
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Enthusiast;Building+Ideas+Into+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;AI+Enthusiast;Building+Ideas+Into+Products)" alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+ideas+into+real+products;Exploring+AI+%26+Full-Stack+Development;Learning+something+new+every+day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+ideas+into+real+products;Exploring+AI+%26+Full-Stack+Development;Learning+something+new+every+day)" alt="Typing introduction" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/kumaramanofficial?label=Followers&style=for-the-badge&logo=github&color=8B5CF6](https://img.shields.io/github/followers/kumaramanofficial?label=Followers\&style=for-the-badge\&logo=github\&color=8B5CF6)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=kumaramanofficial&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=kumaramanofficial\&style=for-the-badge\&color=8B5CF6\&label=PROFILE+VIEWS)" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">     \<img src="[https://img.shields.io/badge/GitHub-kumaramanofficial-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-kumaramanofficial-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=kumaramanofficial&style=for-the-badge&color=8B5CF6](https://komarev.com/ghpvc/?username=kumaramanofficial\&style=for-the-badge\&color=8B5CF6)" alt="Profile views" /> \</p>
 
 ---
 
-## 🧑‍💻 About Me
+## 💫 About Me
 
-I'm an MCA student and developer who enjoys building useful applications, solving problems, and exploring the possibilities of AI.
+🎓 MCA student at Dr. Harisingh Gour University.
 
-- 🎓 Pursuing **MCA** at Dr. Harisingh Gour University.
-- 🚀 Interested in **Full-Stack Development and Generative AI**.
-- 🛠️ Built **Dialectica AI**, a full-stack platform for interview practice and communication skills.
-- 🌱 Currently improving my knowledge of **System Design, Docker, CI/CD, and scalable architecture**.
-- 🎯 My approach: Build. Learn. Improve. Repeat.
+💻 Interested in Full-Stack Development and Generative AI.
 
-```js
-const aman = {
-  role: "Full-Stack Developer",
-  education: "MCA",
-  focus: [
-    "Full-Stack Development",
-    "Generative AI",
-    "Problem Solving"
-  ],
-  currentlyLearning: [
-    "System Design",
-    "Docker & CI/CD",
-    "Scalable Architecture"
-  ],
-  mindset: "Build. Learn. Improve. Repeat."
-};
-```
+🚀 Built **Dialectica AI**, an AI-powered platform for interview practice, debate, and communication skills.
 
-## ⚡ Tech Stack
+🌱 Currently learning System Design, Docker, CI/CD, and scalable architecture.
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cpp,c,java,js,python,html,css,react,nodejs,fastapi,mongodb,mysql,git,github,vscode&perline=8](https://skillicons.dev/icons?i=cpp,c,java,js,python,html,css,react,nodejs,fastapi,mongodb,mysql,git,github,vscode\&perline=8)" /> \</p>
+🎯 I believe in building projects, learning through experimentation, and improving every day.
+
+---
+
+## 🛠️ Tech Stack
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cpp,c,java,js,python,html,css,react,nodejs,fastapi,mongodb,mysql,git,github,vscode&perline=8](https://skillicons.dev/icons?i=cpp,c,java,js,python,html,css,react,nodejs,fastapi,mongodb,mysql,git,github,vscode\&perline=8)" alt="Tech stack" /> \</p>
+
+---
 
 ## 🚀 Featured Projects
 
-\<table>   \<tr>     \<td width="50%">       \<h3>🤖 Dialectica AI\</h3>       \<p>An AI-powered platform designed to help students practise interviews, debates, and communication.\</p>       \<p>\<strong>Stack:\</strong> React · FastAPI · MongoDB\</p>       \<a href="[https://github.com/kumaramanofficial/Dialectical-Ai](https://github.com/kumaramanofficial/Dialectical-Ai)">View Repository ↗\</a>     \</td>     \<td width="50%">       \<h3>🎬 Netflix Clone\</h3>       \<p>A frontend project inspired by the Netflix streaming experience.\</p>       \<p>\<strong>Focus:\</strong> Web Development · UI\</p>       \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">Explore GitHub ↗\</a>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3>🔐 Image Steganography\</h3>       \<p>A project exploring the concept of hiding information inside digital images.\</p>       \<p>\<strong>Focus:\</strong> Programming · Data Concealment\</p>       \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">Explore GitHub ↗\</a>     \</td>     \<td width="50%">       \<h3>✨ More Experiments\</h3>       \<p>I enjoy learning by building. Explore my GitHub for more projects and experiments.\</p>       \<a href="[https://github.com/kumaramanofficial?tab=repositories](https://github.com/kumaramanofficial?tab=repositories)">View All Repositories ↗\</a>     \</td>   \</tr> \</table>
+### 🤖 Dialectica AI
 
-## 📊 GitHub Dashboard
+An AI-powered platform that helps students practise interviews, debates, and communication skills.
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kumaramanofficial&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kumaramanofficial\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=kumaramanofficial&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=kumaramanofficial\&theme=tokyonight\&hide_border=true)" />
-\</p>
+**Tech:** React · FastAPI · MongoDB
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kumaramanofficial&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kumaramanofficial\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+[View Project on GitHub](https://github.com/kumaramanofficial/Dialectical-Ai)
 
-## 🐍 Contribution Journey
+### 🎬 Netflix Clone
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/kumaramanofficial/kumaramanofficial/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/kumaramanofficial/kumaramanofficial/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
-\</p>
+A frontend project inspired by the Netflix streaming experience.
 
-## 🌐 Connect With Me
+[Explore my repositories](https://github.com/kumaramanofficial?tab=repositories)
 
-\<p align="center">   \<a href="[https://linkedin.com/in/kumaramanofficial](https://linkedin.com/in/kumaramanofficial)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@amansharmaindia](https://www.youtube.com/@amansharmaindia)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="[https://x.com/amansharma_in](https://x.com/amansharma_in)">     \<img src="[https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)" />   \</a> \</p>
+### 🔐 Image Steganography
+
+A project exploring the concept of hiding information inside digital images.
+
+[Explore my repositories](https://github.com/kumaramanofficial?tab=repositories)
 
 ---
 
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=kumaramanofficial&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kumaramanofficial\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" /> \</p>
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kumaramanofficial&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kumaramanofficial\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" /> \</p>
+
+---
+
+## 🔥 Contribution Streak
+
 \<p align="center">
-&#x20; \<i>Designed with clarity. Built with curiosity.\</i>
-&#x20; \<br />
-&#x20; ⭐ Thanks for visiting — feel free to explore my repositories!
+&#x20; \<img src="[https://streak-stats.demolab.com?user=kumaramanofficial&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kumaramanofficial\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
 \</p>
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="center">   \<a href="[https://linkedin.com/in/kumaramanofficial](https://linkedin.com/in/kumaramanofficial)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/kumaramanofficial](https://github.com/kumaramanofficial)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.youtube.com/@amansharmaindia](https://www.youtube.com/@amansharmaindia)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube)" alt="YouTube" />   \</a>   \<a href="[https://x.com/amansharma_in](https://x.com/amansharma_in)">     \<img src="[https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x](https://img.shields.io/badge/X-Follow-black?style=for-the-badge\&logo=x)" alt="X" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>Designed with clarity. Built with curiosity.\</i>   \<br />   ⭐ Thanks for visiting my profile! \</p>
