@@ -31,27 +31,64 @@
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🤖 Dialectica AI
+### 🌐 Web & Full-Stack Applications
 
-An AI-powered platform that helps students practise interviews, debates, and communication skills.
+| Project | Description | Repository |
+|---|---|---|
+| **Dialectica / Dialectica AI** | AI-powered interview, debate, and communication practice platform. | [Dialectica](https://github.com/kumaramanofficial/Dialectica) · [Dialectica_AI](https://github.com/kumaramanofficial/Dialectica_AI) · [Dialectica.ai](https://github.com/kumaramanofficial/Dialectica.ai) · [Dialectica-AI](https://github.com/kumaramanofficial/Dialectica-AI) |
+| **Craftopia** | Application project. | [Repository](https://github.com/kumaramanofficial/Craftopia) |
+| **Portfolio** | Portfolio website project. | [Repository](https://github.com/kumaramanofficial/Portfolio) |
+| **Aman-build** | Website/build project. | [Repository](https://github.com/kumaramanofficial/Aman-build) |
+| **amanbuilds** | Website/build project. | [Repository](https://github.com/kumaramanofficial/amanbuilds) |
+| **PDF Compressor** | PDF utility project. | [Repository](https://github.com/kumaramanofficial/PDF-Compressor) |
+| **Gallery** | Gallery application/project. | [Repository](https://github.com/kumaramanofficial/Gallery) |
+| **Penup** | Creative application/project. | [Repository](https://github.com/kumaramanofficial/Penup) |
+| **Spotify Clone** | Music streaming interface clone. | [Repository](https://github.com/kumaramanofficial/Spotify-Clone) |
+| **Chatgpt** | ChatGPT-related project. | [Repository](https://github.com/kumaramanofficial/Chatgpt) |
+| **Rohit Negi Chatbot** | Chatbot project. | [Repository](https://github.com/kumaramanofficial/Rohit-Negi-Chatbot) |
+| **Advance Calculator** | Calculator application. | [Repository](https://github.com/kumaramanofficial/Advance-Calculator) |
+| **AAX to MP3 Converter** | Audio conversion utility. | [Repository](https://github.com/kumaramanofficial/AAX-to-mp3-convertor) |
+| **Online Movie Tickets Booking System** | Movie ticket booking application. | [Repository](https://github.com/kumaramanofficial/Online-Movie-Tickets-Booking-System) |
+| **School Management System** | School administration system. | [Repository](https://github.com/kumaramanofficial/School-Management-System) |
+| **H.D Jain College** | College website/project. | [Repository](https://github.com/kumaramanofficial/H.D-Jain-College) · [HDJC](https://github.com/kumaramanofficial/HDJC) · [Upgraded Version](https://github.com/kumaramanofficial/H.D-Jain-College-Upgraded-Version) |
+| **Library Management System Using C** | Library management project in C. | [Repository](https://github.com/kumaramanofficial/Library-Management-System-Using-C) |
 
-**Tech:** React · FastAPI · MongoDB
+### 🤖 AI, Machine Learning & Emerging Tech
 
-[View Project on GitHub](https://github.com/kumaramanofficial/Dialectical-Ai)
+| Project | Description | Repository |
+|---|---|---|
+| **Image Classification Using Machine Learning** | Machine learning image classification project. | [Repository](https://github.com/kumaramanofficial/Image-Classification-Using-Machine-Learning) |
+| **Forest Fire Detection Using Deep Learning** | Deep learning project for forest-fire detection. | [Repository](https://github.com/kumaramanofficial/Forest-Fire-Detection-Using-Deep-Learning) |
+| **AI Vision** | AI/computer-vision project. | [Repository](https://github.com/kumaramanofficial/AI-Vision) |
+| **VayuCare** | AI/technology project. | [Repository](https://github.com/kumaramanofficial/VayuCare) |
+| **Airwise** | Air-quality/technology project. | [Repository](https://github.com/kumaramanofficial/Airwise) |
+| **Vayu** | Technology project. | [Repository](https://github.com/kumaramanofficial/Vayu) |
+| **Kavach AI** | AI project. | [Repository](https://github.com/kumaramanofficial/Kavach-AI) |
+| **Quantum Courier** | Experimental technology project. | [Repository](https://github.com/kumaramanofficial/Quantum-Courier) |
+| **Land Registry Smart Contract** | Blockchain smart-contract project. | [Repository](https://github.com/kumaramanofficial/Land-Registry-Smart-Contract) |
 
-### 🎬 Netflix Clone
+### 💻 C/C++, DSA & Experiments
 
-A frontend project inspired by the Netflix streaming experience.
+| Project | Description | Repository |
+|---|---|---|
+| **Steganography** | Image steganography project. | [Repository](https://github.com/kumaramanofficial/Steganography) |
+| **C Assignment** | C programming coursework. | [Repository](https://github.com/kumaramanofficial/C-Assignment) |
+| **DSA Assignment** | Data structures and algorithms coursework. | [Repository](https://github.com/kumaramanofficial/DSA-Assignment) |
+| **Kiroween Haunted Terminal Game** | Terminal-based game project. | [Repository](https://github.com/kumaramanofficial/Kiroween-Haunted-Terminal-Game) |
+| **GoFr Microservice Development Framework** | Exploration/project involving GoFr and microservices. | [Repository](https://github.com/kumaramanofficial/GoFr-An-Opinionated-Microservice-Development-Framework) |
+| **Ak** | Experimental repository. | [Repository](https://github.com/kumaramanofficial/Ak) |
 
-[Explore my repositories](https://github.com/kumaramanofficial?tab=repositories)
+### 📚 Learning Resources & Developer Tools
 
-### 🔐 Image Steganography
+| Repository | What it contains |
+|---|---|
+| [Git & GitHub Handbook](https://github.com/kumaramanofficial/Git-GitHub-Handbook) | Git and GitHub learning notes. |
+| [Python Handbook](https://github.com/kumaramanofficial/Python-Handbook) | Python learning notes. |
+| [Build Application with Copilot Agent](https://github.com/kumaramanofficial/build-application-with-copilot-agent) | Copilot agent application experiment. |
 
-A project exploring the concept of hiding information inside digital images.
-
-[Explore my repositories](https://github.com/kumaramanofficial?tab=repositories)
+> This section lists the public repositories found on my GitHub profile. Some repositories are experiments, coursework, learning resources, or alternate project versions—not all are separate production applications.
 
 ---
 
